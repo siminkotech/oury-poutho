@@ -19,3 +19,17 @@ dialog{border:0;border-radius:14px;width:min(440px,94vw);max-height:90vh;padding
 .tools{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:16px}.text{max-width:760px}
 @media(max-width:980px){.top span:nth-child(n+3){display:none}.burger{display:block;margin-left:auto}nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:12px}nav.open{display:flex}header .btn{display:none}header .w{gap:2px}.grid{grid-template-columns:repeat(3,1fr)}.about{grid-template-columns:1fr 1fr}.about ul{grid-column:1/-1}.cols{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.top span:nth-child(n+2){display:none}.brand img{width:40px}.brand b{font-size:18px}header .brand small{display:none}.hero .w,.about,.cols{grid-template-columns:1fr}.adv{grid-template-columns:1fr 1fr;gap:14px;margin:-20px 12px 0;padding-inline:12px}.grid{grid-template-columns:1fr 1fr}.title::before,.title::after{display:none}}
+
+/* Fonds Accueil et À propos */
+.hero{background:linear-gradient(90deg,#FAF8F3e6 0 28%,#FAF8F300 48%),url(home-background.webp) right bottom/cover no-repeat #f8ecd2}
+.hero .w{grid-template-columns:44%;min-height:clamp(380px,32vw,520px);align-content:center}
+.about{background:linear-gradient(90deg,#FAF8F3f2 0 62%,#FAF8F38c 82%,#FAF8F320),url(about-background.webp) right bottom/cover no-repeat #f6eedd}
+.about ul{background:#ffffffd9;border-radius:14px;margin:16px}
+.banner{background:linear-gradient(90deg,#FAF8F3e6 0 35%,#FAF8F300 65%),url(about-background.webp) center bottom/cover no-repeat}
+.banner .w{min-height:clamp(340px,27vw,460px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}.banner p{max-width:420px;margin:6px 0}.banner h1{font-size:clamp(40px,5.5vw,68px);margin:10px 0 0}
+.values{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.values div{background:#fff;border-top:3px solid #DDA72D;border-radius:12px;padding:6px 20px}.values h3{color:#064D29}
+.map{display:block;margin-top:12px}
+@media(max-width:980px){.hero .w{grid-template-columns:58%}}
+@media(max-width:640px){.hero{background:url(home-background.webp) 94% bottom/auto 200px no-repeat #FAF3E3}.hero .w{grid-template-columns:1fr;min-height:0;padding-bottom:236px}
+.about{background:#f6eedd}.banner{background:url(about-background.webp) 85% bottom/auto 190px no-repeat #FAF3E3}.banner .w{min-height:0;padding-block:24px 210px}}
+@media(min-width:981px){.hero .w p:not(.sub){max-width:390px}}
